@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F4F7FB;
+  --color-border: #E2E8F0;
+  --color-text-heading: #0F172A;
+  --color-text-body: #475569;
+  --color-text-muted: #64748B;
+  --color-cta: #FACC15;
+  --color-cta-hover: #EAB308;
+  --color-brand-cobalt: #1A348A;
+  --color-brand-blue: #1B75A5;
+  --color-brand-sky: #4DA6D9;
+  --color-ocean-navy: #0F2460;
+
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --text-display: clamp(2.25rem, 4.4vw, 3.85rem);
+  --text-h1: clamp(1.875rem, 3.2vw, 2.75rem);
+  --text-h2: clamp(1.375rem, 2.2vw, 1.875rem);
+  --text-body: 1rem;
+  --text-caption: 0.8125rem;
+
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-text-heading);
+    background-color: var(--color-bg-primary);
+    scroll-behavior: smooth;
+    font-variant-numeric: normal;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    font-family: var(--font-body);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
